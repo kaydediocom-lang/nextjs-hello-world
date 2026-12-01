@@ -5,7 +5,7 @@ export default function Home() {
     <div>
       {" "}
       <Link href="/about">
-        About
+        omer
       </Link>
     </div>
   );
